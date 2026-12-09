@@ -1,20 +1,20 @@
 {
-  "name": "h5grove",
-  "package": "h5grove",
-  "version": "1.0.0",
-  "title": "مكتبة h5grove — مكتبة h5grove للغة APL للغة APL",
-  "description": "مكتبة h5grove للغة APL. كلمات عربية للغة APL تلف حزمة h5grove.",
-  "entry": "h5grove_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "h5grove"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "h5grove"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-h5grove"
+ "name": "h5grove",
+ "package": "h5grove",
+ "version": "1.0.0",
+ "title": "مكتبة h5grove للغة APL",
+ "description": "مكتبة h5grove للغة APL. كلمات عربية للغة APL تلف حزمة h5grove.",
+ "entry": "h5grove_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "h5grove"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "h5grove"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-h5grove"
 }
