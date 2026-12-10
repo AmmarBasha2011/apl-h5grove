@@ -3,7 +3,7 @@
  "package": "h5grove",
  "version": "1.0.0",
  "title": "مكتبة h5grove للغة APL",
- "description": "مكتبة h5grove للغة APL. كلمات عربية للغة APL تلف حزمة h5grove.",
+ "description": "تقديم محتويات ملفات HDF5 عبر الويب بأسماء عربية: معالجات Tornado وأخطاؤها.",
  "entry": "h5grove_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
