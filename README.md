@@ -1,3 +1,5 @@
+Last updated: 2026-12-07
+
 # مكتبة h5grove للغة APL
 
 مكتبة h5grove للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `h5grove`.
